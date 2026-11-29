@@ -1,0 +1,19 @@
+= Screenshots
+:description: Real screenshots of the live Antora Extensions Registry.
+
+Live site: https://registry.antora-supplemental.org/[registry.antora-supplemental.org].
+
+These captures are of the running registry, not mockups.
+The README shows the home page; this page has the extension directory, theme gallery, and stack builder.
+
+== Extension directory
+
+image::registry-extensions.png[Extension directory with filters, tags, and listing cards,width=800]
+
+== Theme gallery
+
+image::registry-themes.png[Theme gallery with live preview thumbnails,width=800]
+
+== Stack builder
+
+image::registry-stack.png[Stack builder with a picked extension, compatibility check, and generated antora-playbook.yml,width=800]

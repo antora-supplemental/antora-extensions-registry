@@ -60,6 +60,8 @@ link:https://docs.antora-supplemental.org/registry/[Explore the docs] ·
 link:https://github.com/antora-supplemental/antora-extensions-registry/issues[Report Bug]
 endif::[]
 
+image::docs/modules/ROOT/images/registry-home.png[The Antora Extensions Registry home page,width=800]
+
 == About The Project
 
 Community catalog (public brand: *Registry*) for https://antora.org[Antora] extensions, UI themes/bundles, and related ecosystem packages.
