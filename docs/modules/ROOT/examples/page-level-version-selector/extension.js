@@ -3,7 +3,7 @@
 /**
  * Page-level version selector (RFC 0001 spike).
  *
- * Written against the Antora 3.2.0-era tree on dev-centr/antora branch
+ * Written against the Antora 3.2.0-era tree on gitlab.com/AMDphreak/antora branch
  * feature/page-level-version-selector (commit 4319072e). The encoding-guard
  * commit on that branch is not copied; the encoding guard already lives in
  * agent-rules. Design record only. Do not keep developing a full Antora fork.
